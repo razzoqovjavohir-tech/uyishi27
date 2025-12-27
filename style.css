@@ -1,0 +1,121 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(34, 34, 34, 1);
+}
+
+.navbar {
+    width: 100%;
+    height: 540px;
+    background-image: linear-gradient(rgba(34, 34, 34, 1), rgba(0, 0, 0, 0)), url(./1.jpg);
+    background: auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.vr {
+    width: 89;
+    height: 30;
+    color: white;
+    top: 15px;
+    left: 15px;
+    font-weight: 400;
+    position: relative;
+    font-size: 24px;
+
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+
+.navbar2 {
+    width: 940px;
+    height: 802.953125px;
+
+    top: 590px;
+    left: 250px;
+    background-color: rgba(34, 34, 34, 1);
+}
+
+.we {
+    width: 465;
+    height: 106;
+    top: 200px;
+    left: 5px;
+    position: relative;
+    font-weight: 400;
+    color: white;
+    font-size: 48px;
+
+    line-height: 53px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.get {
+    position: relative;
+    width: 85px;
+    height: 39px;
+    top: 210px;
+    left: 710px;
+    color: #0af3cc;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 19px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    border: 1px solid #00D6B4;
+}
+
+.grid {
+    max-width: 1200px;
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 0 20px;
+    left: 300px;
+    position: relative;
+}
+
+.grid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 4px;
+
+}
+
+.lw {
+    width: 136px;
+    height: 30px;
+    top: 30px;
+    left: 702px;
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.navabr3 {
+    width: 1440px;
+    height: 122px;
+    top: 1472px;
+}
+
+.ox {
+    width: 940px;
+    height: 50px;
+    top: 205.95px;
+    left: 720px;
+    position: relative;
+    color: rgba(255, 255, 255, 0.514);
+}
